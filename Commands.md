@@ -3,7 +3,7 @@ Below is a table of frame commands that are currently supported in **ugly** alon
 
 ---
 
-#### `clear_rect x y width height`
+##### `clear_rect x y width height`
 - **JS equivalent:** `context.clearRect ()`
 - **Parameters:**
     - `x`: The `x` parameter of the top left corner of the rectangle
@@ -12,7 +12,7 @@ Below is a table of frame commands that are currently supported in **ugly** alon
     - `height`: The height of the rectangle, in pixels. (Must be non-negative)
 - **Description:** Clears the specified rectangle on the canvas.
 
-#### `fill_style_color r g b a`
+##### `fill_style_color r g b a`
 - **JS equivalent:** `context.fillStyle`
 - **Parameters:**
     - `r`: The red component of the color (integer, 0-255)
@@ -21,7 +21,7 @@ Below is a table of frame commands that are currently supported in **ugly** alon
     - `a`: The alpha component of the color (float, 0.0-1.0)
 - **Description:** Set's the color used for future `fill*` commands.
 
-#### `fill_style_linear_gradient x0 y0 x1 y1 [pos r g b a ...]`
+##### `fill_style_linear_gradient x0 y0 x1 y1 [pos r g b a ...]`
 - **JS equivalent:**
 
         var grd = context.createLinearGradient (x0, y0, x1, y1);
