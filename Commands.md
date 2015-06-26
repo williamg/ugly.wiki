@@ -25,7 +25,7 @@ Below is a table of frame commands that are currently supported in **ugly** alon
 - **JS equivalent:**
 
         var grd = context.createLinearGradient (x0, y0, x1, y1);
-        grd.setColorstop (pos, 'rgba (r, g, b, a)');
+        grd.addColorStop (pos, 'rgba (r, g, b, a)');
         ....
         context.fillStyle = grd;
 - **Parameters:**
