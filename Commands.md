@@ -168,6 +168,30 @@ Below is a table of frame commands that are currently supported in **ugly** alon
     - `height`: The height of the rectangle, in pixels. (Must be non-negative)
 - **Description:** Creates the specified rectangular path
 
+##### `rotate angle`
+- **JS equivalent:** `context.rotate (angle)`
+- **Parameters:**
+    - `angle`: The angle by which to rotate the canvas
+- **Description:** Rotate future drawings by the specified angle
+
+##### `scale scaleWidth scaleHeight`
+- **JS equivalent:** `context.scale (scaleWidth, scaleHeight)`
+- **Parameters:**
+    - `scaleWidth`: A percentage by which to scale the width (must be non-negative)
+    - `scaleHeight`: A percentage by which to scale the height (must be non-negative)
+- **Description:** Scales future drawing and positioning by the given scale factors
+
+##### `set_transform a b c d e f`
+- **JS equivalent:** `context.setTransform (a, b, c, d, e f)`
+- **Parameters:**
+    - `a`: Scale the drawing horizontally
+    - `b`: Skew the drawing horizontally
+    - `c`: Skew the drawing vertically
+    - `d`: Scale the drawing vertically
+    - `e`: Move the drawing horizontally
+    - `f`: Move the drawing vertically
+- **Description:** Sets the tranformation matrix as defined
+
 ##### `shadow_blur blur`
 - **JS equivalent:** `context.shadowBlur = blur`
 - **Parameters:**
@@ -257,6 +281,24 @@ Below is a table of frame commands that are currently supported in **ugly** alon
     - `b`: The blue component of the color (integer, 0-255)
     - `a`: The alpha component of the color (float, 0.0-1.0)
 - **Description:** Creates a radial gradient and sets it as the canvas's stroke style.
+
+##### `transform a b c d e f`
+- **JS equivalent:** `context.transform (a, b, c, d, e f)`
+- **Parameters:**
+    - `a`: Scale the drawing horizontally
+    - `b`: Skew the drawing horizontally
+    - `c`: Skew the drawing vertically
+    - `d`: Scale the drawing vertically
+    - `e`: Move the drawing horizontally
+    - `f`: Move the drawing vertically
+- **Description:** Applies a new trawnsformation matrix to the existing one to get a new transformation matrix. 
+
+##### `translate x y`
+- **JS equivalent:** `context.translate (x, y)`
+- **Parameters:**
+    - `x`: The amount to move the origin in the x direction
+    - `y`: The amount to move the origin in the y direction
+- **Description:** Translates the origin by the given amounts; only affects future drawings
 
 ##### `quadratic_curve_to cpx cpy x y`
 - **JS equivalent:** `context.quadraticCurveTo (cpx, cpy, x, y)`
