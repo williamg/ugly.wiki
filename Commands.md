@@ -73,7 +73,7 @@ Below is a table of frame commands that are currently supported in **ugly** alon
 ##### `clip`
 - **JS equivalent:** `context.clip ()`
 - **Parameters:** None
-- **Description:** Clip a region. All future frawing will only be displayed if it is within the region
+- **Description:** Clip a region. All future drawing will only be displayed if it is within the region
 
 ##### `close_path`
 - **JS equivalent:** `context.closePath ()`
@@ -101,6 +101,16 @@ Below is a table of frame commands that are currently supported in **ugly** alon
     - `b`: The blue component of the color (integer, 0-255)
     - `a`: The alpha component of the color (float, 0.0-1.0)
 - **Description:** Sets the color used for future `fill*` commands.
+
+##### `fill_style_image_pattern imageName repeatType`
+- **JS equivalent:**
+
+        var pat = context.createPattern (..., repeatType);
+        context.fillStyle = pat;
+- **Parameters:**
+    - `imageName`: The name of the image to load as dictated by `load_image`; should be surrounded by double-quotes
+    - `repeatType`: How the pattern should be repeated (options are `repeat`, `repeat-x`, `repeat-y`, or `no-repeat`)
+- **Description:** Sets the current fill style to the image pattern
 
 ##### `fill_style_linear_gradient x0 y0 x1 y1 [pos r g b a ...]`
 - **JS equivalent:**
@@ -295,6 +305,16 @@ Below is a table of frame commands that are currently supported in **ugly** alon
     - `b`: The blue component of the color (integer, 0-255)
     - `a`: The alpha component of the color (float, 0.0-1.0)
 - **Description:** Sets the color used for future `stroke*` commands.
+
+##### `stroke_style_image_pattern imageName repeatType`
+- **JS equivalent:**
+
+        var pat = context.createPattern (..., repeatType);
+        context.strokeStyle = pat;
+- **Parameters:**
+    - `imageName`: The name of the image to load as dictated by `load_image`; should be surrounded by double-quotes
+    - `repeatType`: How the pattern should be repeated (options are `repeat`, `repeat-x`, `repeat-y`, or `no-repeat`)
+- **Description:** Sets the current stroke style to the image pattern
 
 ##### `stroke_style_linear_gradient x0 y0 x1 y1 [pos r g b a ...]`
 - **JS equivalent:**
