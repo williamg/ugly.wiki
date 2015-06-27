@@ -1,3 +1,16 @@
+# Config Commands
+Below is a list of supported configuration commands
+
+##### `canvas_size width height`
+
+##### `letterbox_color r g b`
+- **Parameters:**
+    - `r`: The red component of the color
+    - `g`: The green component of the color
+    - `b`: The blue component of the color
+- **Description:** Sets the color for the regions of the viewer not covered by the canvas
+
+
 # Frame Commands
 Below is a table of frame commands that are currently supported in **ugly** alongside their native Javascript equivalents. **ugly** is stricter than Javascript in some commands as far as what it considers valid parameters. Notable differences are...noted.
 
