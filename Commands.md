@@ -3,6 +3,42 @@ Below is a table of frame commands that are currently supported in **ugly** alon
 
 ---
 
+##### `arc x y r sAngle eAngle`
+- **JS equivalent:** `context.arc (x, y, r, sAngle, eAngle)`
+- **Parameters:**
+    - `x`: The `x` parameter of the center of the arc
+    - `y`: The `y` parameter of the center of the arc
+    - `r`: The radius of the arc
+    - `sAngle`: The starting angle in radians
+    - `eAngle`: The ending angle in radians
+- **Description:** Draws an arc onto the canvas
+
+##### `arc_to x1 y1 x2 y2 r`
+- **JS equivalent:** `context.arcTo (x1, y1, x2, y2, r)`
+- **Parameters:**
+    - `x1`: The x coordinate of the first point
+    - `y1`: The y coordinate of the first point
+    - `x2`: The x coordinate of the second point
+    - `y2`: The y coordinate of the second point
+    - `r`: The radius of the arc between the two points
+- **Description:** Draws an arc between two tangents
+
+##### `begin_path`
+- **JS equivalent:** `context.beginPath ()`
+- **Parameters:** None
+- **Description:** Starts a new path
+
+##### `bezier_curve_to cp1x cp1y cp2x cp2y x y`
+- **JS equivalent:** `context.bezierCurveTo (cp1x, cp1y, cp2x, cp2y, x, y)`
+- **Parameters:**
+    - `cp1x`: The x coordinate of the first control point
+    - `cp1y`: The y coordinate of the first control point
+    - `cp2x`: The x coordinate of the second control point
+    - `cp2y`: The y coordinate of the second control point
+    - `x`: The x coordinate of the ending  point
+    - `y`: The y coordinate of the ending  point
+- **Description:** Draws a bezier curve with the specified control point to the end point
+
 ##### `clear_rect x y width height`
 - **JS equivalent:** `context.clearRect (x, y, width, height)`
 - **Parameters:**
@@ -11,6 +47,21 @@ Below is a table of frame commands that are currently supported in **ugly** alon
     - `width`: The width of the rectangle, in pixels. (Must be non-negative)
     - `height`: The height of the rectangle, in pixels. (Must be non-negative)
 - **Description:** Clears the specified rectangle on the canvas.
+
+##### `clip`
+- **JS equivalent:** `context.clip ()`
+- **Parameters:** None
+- **Description:** Clip a region. All future frawing will only be displayed if it is within the region
+
+##### `close_path`
+- **JS equivalent:** `context.closePath ()`
+- **Parameters:** None
+- **Description:** Closes the current path back to the starting point
+
+##### `fill`
+- **JS equivalent:** `context.fill ()`
+- **Parameters:** None
+- **Description:** Fills the current path
 
 ##### `fill_style_color r g b a`
 - **JS equivalent:** `context.fillStyle = 'rgba(r, g, b, a)'`
@@ -82,6 +133,13 @@ Below is a table of frame commands that are currently supported in **ugly** alon
     - `capType`: Must be `bevel`, `round`, or `miter`.
 - **Description:** Sets the line join type
 
+##### `line_to x y`
+- **JS equivalent:** `context.lineTo (x, y)`
+- **Parameters:**
+    - `x`: The x coordinate to which the line should be drawn
+    - `y`: The y coordinate to which the line should be drawn
+- **Description:** Draws a line to the specified point
+
 ##### `line_width width`
 - **JS equivalent:** `context.lineWidth = width`
 - **Parameters:**
@@ -93,6 +151,13 @@ Below is a table of frame commands that are currently supported in **ugly** alon
 - **Parameters:**
     - `limit`: Must be non-negative
 - **Description:** If the `joinType` is set to `miter` this sets the maximum miter length
+
+##### `move_to x y`
+- **JS equivalent:** `context.moveTo (x, y)`
+- **Parameters:**
+    - `x`: The x coordinate to move to
+    -`y`: The y coordinate to move to
+- **Description:** Moves the pen to the specified point without drawing
 
 ##### `rect x y width height`
 - **JS equivalent:** `context.rect (x, y, width, height)`
@@ -129,6 +194,11 @@ Below is a table of frame commands that are currently supported in **ugly** alon
 - **Parameters:**
     - `yOffset`: The yOffset in pixels
 - **Description:** Sets the y-offset of shadows
+
+##### `stroke`
+- **JS equivalent:** `context.stroke ()`
+- **Parameters:** None
+- **Description:** Strokes the current path
 
 ##### `stroke_rect x y width height`
 - **JS equivalent:** `context.strokeRect (x, y, width, height)`
@@ -187,3 +257,11 @@ Below is a table of frame commands that are currently supported in **ugly** alon
     - `b`: The blue component of the color (integer, 0-255)
     - `a`: The alpha component of the color (float, 0.0-1.0)
 - **Description:** Creates a radial gradient and sets it as the canvas's stroke style.
+
+##### `quadratic_curve_to cpx cpy x y`
+- **JS equivalent:** `context.quadraticCurveTo (cpx, cpy, x, y)`
+- **Parameters:**
+    - `cpx`: The x location of the control point
+    - `cpy`: The y location of the control point
+    - `x`: The x location to finish at
+    -`y`: The y location to finish at
