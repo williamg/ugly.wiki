@@ -212,11 +212,21 @@ Below is a table of frame commands that are currently supported in **ugly** alon
     - `height`: The height of the rectangle, in pixels. (Must be non-negative)
 - **Description:** Creates the specified rectangular path
 
+##### `restore`
+- **JS equivalent:** `context.restore ()`
+- **Parameters:** None
+- **Description:** Restores the canvas to the state when `save` was called.
+
 ##### `rotate angle`
 - **JS equivalent:** `context.rotate (angle)`
 - **Parameters:**
     - `angle`: The angle by which to rotate the canvas
 - **Description:** Rotate future drawings by the specified angle
+
+##### `save`
+- **JS equivalent:** `context.save ()`
+- **Parameters:** None
+- **Description:** Save the current context. Can be restored with `restore`.
 
 ##### `scale scaleWidth scaleHeight`
 - **JS equivalent:** `context.scale (scaleWidth, scaleHeight)`
