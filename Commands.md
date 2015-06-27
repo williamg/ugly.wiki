@@ -2,6 +2,10 @@
 Below is a list of supported configuration commands
 
 ##### `canvas_size width height`
+- **Paramteres:**
+    - `width`: Sets the width of the canvas in pixels
+    - `height`: Sets the height of the canvas in pixels
+- **Description:** Sets the size of the canvas
 
 ##### `letterbox_color r g b`
 - **Parameters:**
@@ -10,6 +14,11 @@ Below is a list of supported configuration commands
     - `b`: The blue component of the color
 - **Description:** Sets the color for the regions of the viewer not covered by the canvas
 
+##### `load_image name source`
+- **Parameters:**
+    - `name`: The name to associate with this image; should be surrounded by double quotes
+    - `source`: The source (url) to this image; should be surrounded by double quotes
+- **Description:** Loads an image and saves it for use in frame commands
 
 # Frame Commands
 Below is a table of frame commands that are currently supported in **ugly** alongside their native Javascript equivalents. **ugly** is stricter than Javascript in some commands as far as what it considers valid parameters. Notable differences are...noted.
