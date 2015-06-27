@@ -80,6 +80,14 @@ Below is a table of frame commands that are currently supported in **ugly** alon
 - **Parameters:** None
 - **Description:** Closes the current path back to the starting point
 
+##### `draw_image imageName x y`
+- **JS equivalent:** `context.drawImage (..., x, y)`
+- **Parameters:**
+    - `imageName`: The name of the image that was used when the image was loaded with `load_image`; should be surrounded by double-quotes
+    - `x`: The x coordinate at which to draw the image
+    - `y`: The y coordinate at which to draw the image
+- **Description:** Draws the image on the canvas
+
 ##### `fill`
 - **JS equivalent:** `context.fill ()`
 - **Parameters:** None
