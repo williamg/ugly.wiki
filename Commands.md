@@ -121,6 +121,20 @@ Below is a table of frame commands that are currently supported in **ugly** alon
     - `height`: The height of the rectangle, in pixels. (Must be non-negative)
 - **Description:** Fills the specified rectangle with the current `fillStyle`
 
+##### `fill_text textString x y`
+- **JS equivalent:** `context.fillText ('textString', x, y)`
+- **Parameters:**
+    - `textString`: The text to write. It should be surrounded in double quotes (`"`) and all non-enclosing double-quotes should be escaped with `\`.
+    - `x`: The x location at which to draw the text
+    - `y`: The y location at which to draw the text
+- **Description:** Draws filled text at the specified position
+
+##### `font fontString`
+- **JS equivalent:** `context.font = 'fontString'`
+- **Parameters:**
+    - `fontString`: [A CSS-style font string](https://developer.mozilla.org/en-US/docs/Web/CSS/font)
+- **Description:** Sets the font used for drawing text
+
 ##### `line_cap capType`
 - **JS equivalent:** `context.lineCap = capType`
 - **Parameters:**
@@ -282,6 +296,14 @@ Below is a table of frame commands that are currently supported in **ugly** alon
     - `a`: The alpha component of the color (float, 0.0-1.0)
 - **Description:** Creates a radial gradient and sets it as the canvas's stroke style.
 
+##### `stroke_text textString x y`
+- **JS equivalent:** `context.strokeText ('textString', x, y)`
+- **Parameters:**
+    - `textString`: The text to write. It should be surrounded in double quotes (`"`) and all non-enclosing double-quotes should be escaped with `\`.
+    - `x`: The x location at which to draw the text
+    - `y`: The y location at which to draw the text
+- **Description:** Draws stroked (non-filled) text at the specified position
+
 ##### `transform a b c d e f`
 - **JS equivalent:** `context.transform (a, b, c, d, e f)`
 - **Parameters:**
@@ -292,6 +314,18 @@ Below is a table of frame commands that are currently supported in **ugly** alon
     - `e`: Move the drawing horizontally
     - `f`: Move the drawing vertically
 - **Description:** Applies a new trawnsformation matrix to the existing one to get a new transformation matrix. 
+
+##### `text_align align`
+- **JS equivalent:** `context.textAlign = 'align'`
+- **Parameters:**
+    - `align`: The type of alignment to use. (Options are `start`, `end`, `center`, `left`, or `right`)
+- **Description:** Sets the text alignment used for drawing text
+
+##### `text_baseline baseline`
+- **JS equivalent:** `context.textBaseline = 'baseline'`
+- **Parameters:**
+    - `baseline`: The type of baseline to use. (Options are `alphabetic`, `top`, `hanging`, `middle`, `ideographic`, or `bottom`)
+- **Description:** Sets the baseline used for text
 
 ##### `translate x y`
 - **JS equivalent:** `context.translate (x, y)`
@@ -306,4 +340,4 @@ Below is a table of frame commands that are currently supported in **ugly** alon
     - `cpx`: The x location of the control point
     - `cpy`: The y location of the control point
     - `x`: The x location to finish at
-    -`y`: The y location to finish at
+    - `y`: The y location to finish at
