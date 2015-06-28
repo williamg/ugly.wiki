@@ -9,7 +9,7 @@ Below is a list of supported configuration commands
 
 ##### `fullscreen choice`
 - **Parameters:**
-    - `choice`: A boolean value ('true' or 'false')
+    - `choice`: A boolean value (`true` or `false`)
 - **Description:** If `fullscreen` is true, the canvas will automatically resize to be as large as possible
 while maintaining the aspect ratio defined by `canvas_size`. Note, this doesn't affect the canvas coordinate system it merely scales the display.
 
