@@ -2,10 +2,16 @@
 Below is a list of supported configuration commands
 
 ##### `canvas_size width height`
-- **Paramteres:**
+- **Paramters:**
     - `width`: Sets the width of the canvas in pixels
     - `height`: Sets the height of the canvas in pixels
 - **Description:** Sets the size of the canvas
+
+##### `fullscreen choice`
+- **Parameters:**
+    - `choice`: A boolean value ('true' or 'false')
+- **Description:** If `fullscreen` is true, the canvas will automatically resize to be as large as possible
+while maintaining the aspect ratio defined by `canvas_size`. Note, this doesn't affect the canvas coordinate system it merely scales the display.
 
 ##### `letterbox_color r g b`
 - **Parameters:**
