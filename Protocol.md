@@ -16,6 +16,8 @@ The **ugly** syntax is fairly straightforward. Every chunk declaration and every
 
 To declare a chunk simply output its name on its own line prefixed by a `$`. After you've finished declaring all the commands for a particular chunk, you should close the chunk by writing the chunk name prefixed by `$END_` on a new line.
 
+**ugly** does not require that a `CONFIG` chunk be specified. However, if a `CONFIG` chunk is specified, there can only be one and it must be the first chunk declared.
+
 ### Example
 Here's a sample of what an input to **ugly** might look like:
 
