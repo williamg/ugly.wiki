@@ -2,14 +2,16 @@
 Below is a list of supported configuration commands
 
 ##### `canvas_size width height`
-- **Paramters:**
+- **Parameters:**
     - `width`: Sets the width of the canvas in pixels
     - `height`: Sets the height of the canvas in pixels
+- **Default:** 640x480
 - **Description:** Sets the size of the canvas
 
 ##### `fullscreen choice`
 - **Parameters:**
     - `choice`: A boolean value (`true` or `false`)
+- **Default:** `true`
 - **Description:** If `fullscreen` is true, the canvas will automatically resize to be as large as possible
 while maintaining the aspect ratio defined by `canvas_size`. Note, this doesn't affect the canvas coordinate system it merely scales the display.
 
@@ -18,6 +20,7 @@ while maintaining the aspect ratio defined by `canvas_size`. Note, this doesn't 
     - `r`: The red component of the color
     - `g`: The green component of the color
     - `b`: The blue component of the color
+- **Default:** 0 0 0 (black)
 - **Description:** Sets the color for the regions of the viewer not covered by the canvas
 
 ##### `load_image name source`
