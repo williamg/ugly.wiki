@@ -1,3 +1,1 @@
-Welcome to the ugly wiki!
-
-This is a work in progress.
+Welcome to the ugly wiki! Everything you need is in the sidebar (unless it's not, in which case you should create an issue so that I can put it there!)
